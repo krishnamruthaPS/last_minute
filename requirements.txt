@@ -1,4 +1,7 @@
 langchain
 langchain-ollama
-langchain-chroma
+pinecone
 pandas
+gradio
+pypdf
+python-docx
